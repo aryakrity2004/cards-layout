@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Cards</title>
+    <style>
+        body{
+            background-color: rgb(104, 103, 103);
+            width: 100%;
+        }
+        .container{
+            max-width: 100%;
+            /* border: 2px solid red; */
+            margin:20px auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card{
+            height: 200px;
+            width: 100%;
+            background-color: orange;
+            border-radius: 20px;
+text-align: center;
+font-size: 30px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+ /* mobile second approach  */
+
+        }
+        /* 480 se 0 tk 1 card  */
+        /* mobile (1 cards) */
+        /* Mobile – 2 cards */
+        /* 768 se 480 tk 2 card  */
+@media (min-width: 480px){
+    .card{
+        width: calc(50% - 20px);
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}
+
+/* Tablet – 3 cards */
+
+/* 1024 se 768 tk 3 crad  */
+@media (min-width: 768px){
+    .card{
+        width: calc(33.33% - 20px);
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}
+/* 1024 se upr 4 card dikhinge  */
+/* Desktop – 4 cards */
+@media (min-width: 1024px){
+    .card{
+        width: calc(25% - 20px);
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">Krity Singh</div>
+        <div class="card">Mushkan Saini</div>
+        <div class="card">Anjali Mehra</div>
+        <div class="card">Sanchita Mali</div>
+        <div class="card">Shalu Chaudhary</div>
+        <div class="card">Diya Dviwedi</div>
+        <div class="card">Rinku Kumari</div>
+        <div class="card">Parul Rajput</div>
+        <div class="card">Shurbhi </div>
+        <div class="card">Prachi</div>
+        <div class="card">Mitali Sharma</div>
+        <div class="card">Chhavi Jain</div>
+    </div>
+</body>
+</html>

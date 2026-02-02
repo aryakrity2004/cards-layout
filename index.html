@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Cards</title>
+    <style>
+        body{
+            background-color: rgb(104, 103, 103);
+            width: 100%;
+        }
+        .container{
+            max-width: 1200px;
+            /* border: 2px solid red; */
+            margin:20px auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card{
+            height: 200px;
+             width: calc(25% - 20px);
+            background-color: orange;
+            border-radius: 20px;
+text-align: center;
+font-size: 30px;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+        /* } desktop ....  */
+        /*   1024 se upr 4 card  */
+        @media (min-width: 1024px){
+    .card{
+        width: calc(25% - 20px);
+        /* clamp(MIN, IDEAL, MAX)  */
+        font-size: clamp(20px, 3vw, 30px);
+    }
+}
+/* 991 se 1024 tk 3 card  */
+       /* Tablet – 3 cards */
+@media (max-width: 991px){
+    .card{
+        width: calc(33.33% - 20px);
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}
+
+
+
+/* Mobile – 2 cards */
+@media (max-width: 767px){
+    .card{
+        width: calc(50% - 20px);
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}
+/* 0 se 479 neeche 1 card dikhinge  */
+
+/* Small mobile – 1 card */
+@media (max-width: 479px){
+    .card{
+        width: 100%;
+        font-size: clamp(20px, 3vw, 30px);
+
+    }
+}    
+
+        /* mobile second approach  */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">Krity Singh</div>
+        <div class="card">Mushkan Saini</div>
+        <div class="card">Anjali Mehra</div>
+        <div class="card">Sanchita Mali</div>
+        <div class="card">Shalu Chaudhary</div>
+        <div class="card">Diya Dviwedi</div>
+        <div class="card">Rinku Kumari</div>
+        <div class="card">Parul Rajput</div>
+        <div class="card">Shurbhi </div>
+        <div class="card">Prachi</div>
+        <div class="card">Mitali Sharma</div>
+        <div class="card">Chhavi Jain</div>
+    </div>
+</body>
+</html>
